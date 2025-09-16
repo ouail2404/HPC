@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/static/css/main.ef973a64.css",
+    "main.js": "/static/js/main.aee7cbfa.js",
+    "static/media/BGIMAGE.jpg": "/static/media/BGIMAGE.397eca1c9f443d0e9b4a.jpg",
+    "static/media/BH.JPG": "/static/media/BH.edd34e358cc07bda4f43.JPG",
+    "static/media/R.jpeg": "/static/media/R.5f934269e6fd30e35440.jpeg",
+    "static/media/rahim.png": "/static/media/rahim.ece27b0d6da4b2529747.png",
+    "static/media/HPC.png": "/static/media/HPC.93d4d0ed210c4d3f4811.png",
+    "static/media/ronert.png": "/static/media/ronert.68400297894f69f7be6e.png",
+    "static/media/lahcen laayouni.png": "/static/media/lahcen laayouni.a953f55f9118a6088414.png",
+    "static/media/sharma.png": "/static/media/sharma.238e85533d90b6415f9f.png",
+    "static/media/KISSAMI.png": "/static/media/KISSAMI.8919efe99908ab50d762.png",
+    "static/media/O-M.jpg": "/static/media/O-M.6df8a29d73cdc8097e30.jpg",
+    "static/media/H-M.jpg": "/static/media/H-M.137f7b5770b9d3eab11d.jpg",
+    "static/media/safae.jpg": "/static/media/safae.55387438a8791cb173f6.jpg",
+    "index.html": "/index.html",
+    "main.ef973a64.css.map": "/static/css/main.ef973a64.css.map",
+    "main.aee7cbfa.js.map": "/static/js/main.aee7cbfa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ef973a64.css",
+    "static/js/main.aee7cbfa.js"
+  ]
+}

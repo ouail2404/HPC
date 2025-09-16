@@ -1,0 +1,154 @@
+import React, { useRef, useEffect, useState } from "react";
+
+const Hero = () => {
+  const [isVisible, setIsVisible] = useState(false);
+  const heroRef = useRef(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0].isIntersecting) {
+          setIsVisible(true);
+        }
+      },
+      { threshold: 0.1 }
+    );
+
+    if (heroRef.current) {
+      observer.observe(heroRef.current);//sat
+    }
+
+    return () => {
+      if (heroRef.current) {
+        observer.unobserve(heroRef.current);
+      }
+    };
+  }, []);
+
+  return (
+    <div
+      ref={heroRef}
+      className="text-black flex flex-col items-center justify-center space-y-8 bg-gradient-to-b from-gray-50 to-gray-100 min-h-screen my-3"
+    >
+      {/* Hero Section Title */}
+      <h1
+        className={`text-center text-3xl sm:text-4xl md:text-5xl font-extrabold transition-all duration-700 
+        ${isVisible ? "animate-fadeInUp" : "opacity-0"}`}
+        style={{ animationDelay: "0s" }}
+      >
+        Morocco <span className="text-blue-500">HPC</span> Events
+      </h1>
+
+      <p
+        className={`text-center text-gray-700 max-w-2xl px-4 text-lg transition-all duration-700 
+        ${isVisible ? "animate-fadeInUp" : "opacity-0"}`}
+        style={{ animationDelay: "0.2s" }}
+      >
+        Join us in exploring cutting-edge topics in HPC (High-Performance
+        Computing) through interactive webinars and engaging conferences.
+      </p>
+
+      {/* Flex Container for Webinars and Conferences */}
+      <div
+        className={`flex flex-wrap justify-center gap-8 max-w-7xl transition-all duration-700 
+        ${isVisible ? "animate-fadeInUp" : "opacity-0"}`}
+        style={{ animationDelay: "0.4s" }}
+      >
+        {/* Webinars Section */}
+        <div className="bg-white shadow-xl p-8 rounded-xl w-full sm:w-[90%] md:w-[45%] lg:w-[30%] flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition duration-300 relative overflow-hidden">
+          {/* Blue accent bar */}
+          <div className="absolute top-0 left-0 w-full h-2 bg-blue-500"></div>
+          
+          <div>
+            <h3 className="text-2xl font-bold text-blue-800 mb-6 flex items-center">
+              <span className="bg-blue-100 p-2 rounded-full mr-3">
+                <i className="fas fa-video text-blue-500"></i>
+              </span>
+              Webinars
+            </h3>
+            <ul className="space-y-6 text-gray-700">
+              <li className="flex items-start">
+                <div className="min-w-[24px] mt-1">•</div>
+                <div>
+                  <p className="font-semibold">HPC101 - Kickoff Your Journey</p>
+                  <p className="text-sm text-gray-500">Learn the fundamentals of High-Performance Computing</p>
+                </div>
+              </li>
+              <li className="flex items-start">
+                <div className="min-w-[24px] mt-1">•</div>
+                <div>
+                  <p className="font-semibold">Large Vision Model Parallelization</p>
+                  <p className="text-sm text-gray-500">Advanced techniques for model parallelization on HPC systems</p>
+                </div>
+              </li>
+              <li className="flex items-start">
+                <div className="min-w-[24px] mt-1">•</div>
+                <div>
+                  <p className="font-semibold">Marwan Supercomputing Center</p>
+                  <p className="text-sm text-gray-500">Exploring Morocco's leading HPC infrastructure</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <a 
+            href="Webinars"
+            className="inline-flex items-center text-blue-500 font-semibold mt-8 group hover:text-blue-600"
+          >
+            Explore Webinars
+            <span className="ml-2 transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+
+        {/* Events Section */}
+        <div className="bg-white shadow-xl p-8 rounded-xl w-full sm:w-[90%] md:w-[45%] lg:w-[30%] flex flex-col justify-between hover:scale-105 hover:shadow-2xl transition duration-300 relative overflow-hidden">
+          {/* Blue accent bar */}
+          <div className="absolute top-0 left-0 w-full h-2 bg-blue-500"></div>
+          
+          <div>
+            <h3 className="text-2xl font-bold text-blue-800 mb-6 flex items-center">
+              <span className="bg-blue-100 p-2 rounded-full mr-3">
+                <i className="fas fa-calendar-alt text-blue-500"></i>
+              </span>
+              Events
+            </h3>
+            <ul className="space-y-6 text-gray-700">
+              <li className="flex items-start">
+                <div className="min-w-[24px] mt-1">•</div>
+                <div>
+                  <p className="font-semibold">MoroccoHPC Annual Conference '25</p>
+                  <p className="text-sm text-gray-500">Join us for our flagship conference event</p>
+                  <p className="text-xs text-blue-500 mt-1">Coming Soon</p>
+                </div>
+              </li>
+              <li className="flex items-start">
+                <div className="min-w-[24px] mt-1">•</div>
+                <div>
+                  <p className="font-semibold">Workshops & Training</p>
+                  <p className="text-sm text-gray-500">Hands-on sessions with industry experts</p>
+                  <p className="text-xs text-blue-500 mt-1">To be announced</p>
+                </div>
+              </li>
+              <li className="flex items-start">
+                <div className="min-w-[24px] mt-1">•</div>
+                <div>
+                  <p className="font-semibold">Networking Events</p>
+                  <p className="text-sm text-gray-500">Connect with the HPC community</p>
+                  <p className="text-xs text-blue-500 mt-1">To be announced</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <a 
+            href="conference"
+            className="inline-flex items-center text-blue-500 font-semibold mt-8 group hover:text-blue-600"
+          >
+            View Events
+            <span className="ml-2 transform group-hover:translate-x-1 transition-transform">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Hero;
