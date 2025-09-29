@@ -1,2 +1,1 @@
-# HPC
-code for morocco HPC website
+# Morocco_HPC

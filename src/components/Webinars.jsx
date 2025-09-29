@@ -62,7 +62,74 @@ const webinars = [
     date: "NOVEMBER 22TH, 2024",
     link: "https://www.youtube.com/watch?v=gB8_Mr-mb0o&ab_channel=MoroccoHPC",
   },
+  {
+    id: 5,
+    title: "Webinar: Safe and Guaranteed Learning-based Control of Cyber-physical Systems",
+    speakers: ["Dr. Adnane Saoud ", "Dr. Safae Bourhnane"],
+    roles: [
+      "Associate Professor",
+      "Scientific Computing Team Leader at the National Center for Scientific and Technical Research (CNRST)",
+    ],
+    date: "JANUARY 17TH, 2025",
+    link: "https://www.youtube.com/watch?v=iiQqzxMZGTI",
+  },
+  {
+    id: 6,
+    title: "Webinar: Cybersecurity in High-Performance Computing (HPC) - Challenges and Best Practices",
+    speakers: ["Dr. Imad Kissami", "Dr. Hanane Lamaazi"],
+    roles: [
+      "Assistant Professor at UM6P",
+      "Assistant Professor at UAE university ",
+    ],
+    date: "FEBRUARY 7TH, 2025",
+    link: "https://www.youtube.com/watch?v=1Z0AjBimIP0",
+  },
+  {
+    id: 7,
+    title: "Webinar: Enhancing High-Performance Computing with Software-Defined Networking",
+    speakers: ["Dr. Safae Bourhnane", "Dr. Najm Naji"],
+    roles: [
+      "High Performance Computing Specialist, Leibniz Institute for Natural Product Research and Infection Biology - Hans Knöll Institute  ",
+      "Ph.D",
+    ],
+    date: "FEBRUARY 21TH, 2025",
+    link: "https://www.youtube.com/watch?v=ib4oagENMbM",
+  },
+  {
+    id: 8,
+    title: "Webinar: A cocktail of Tools to Manage an HPC Cluster in a Flexible and Automated Way",
+    speakers: ["Dr. Imad Kissami", "Dr. Nicolas Greneche"],
+    roles: [
+      "Assistant Professor at UM6P",
+      "Head of research support at University Sorbonne Paris",
+    ],
+    date: "APRIL 18TH, 2025",
+    link: "https://www.youtube.com/watch?v=UXQmFpAJhKw",
+  },
+  {
+    id: 9,
+    title: "Webinar: AI Inference at Speed: How SambaNova Is Redefining Sovereign AI Infrastructure Beyond GPUs",
+    speakers: ["Dr. Safae Bourhnane", "Dr. Soufiane Chami"],
+    roles: [
+      "High Performance Computing Specialist, Leibniz Institute for Natural Product Research and Infection Biology - Hans Knöll Institute  ",
+      "AI Solutions Engineer ",
+    ],
+    date: "MAY 2ND, 2025",
+    link: "https://www.youtube.com/watch?v=Rjsbvsgv80A",
+  },
+  {
+    id: 10,
+    title: "Webinar: From Simulation to Prediction: How HPC Powers the Future of AI",
+    speakers: ["Dr. Safae Bourhnane", "Dr. Sara El Ateif"],
+    roles: [
+      "High Performance Computing Specialist, Leibniz Institute for Natural Product Research and Infection Biology - Hans Knöll Institute  ",
+      "Big Data and AI Assistant Professor",
+    ],
+    date: "JULY 4TH, 2025",
+    link: "https://www.youtube.com/watch?v=4G8vPx1K0ow",
+  },
 ];
+
 
 function Webinars() {
   return (

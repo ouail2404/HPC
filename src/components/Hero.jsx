@@ -113,7 +113,7 @@ const Hero = () => {
             </h3>
             <ul className="space-y-6 text-gray-700">
               <li className="flex items-start">
-                <div className="min-w-[24px] mt-1">•</div>
+                <div className="min-w-[24px] mt-1"></div>
                 <div>
                   <p className="font-semibold">MoroccoHPC Annual Conference '25</p>
                   <p className="text-sm text-gray-500">Join us for our flagship conference event</p>

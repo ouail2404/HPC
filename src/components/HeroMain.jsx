@@ -51,15 +51,22 @@ export default function HeroMain() {
               alt="Ouail El Maadi"
               className="rounded-full w-24 h-24 md:w-32 md:h-32 object-cover mb-4 border-4 border-[#3366FF] shadow-lg mx-auto"
             />
-            <h1 className="text-lg md:text-2xl font-bold text-center mb-2 md:mb-4 text-[#3366FF]">
-              MoroccoHPC Annual Conference '25
-            </h1>
+            <a
+  href="https://toubkal.um6p.ma/supercomputingafrica"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <h1 className="text-lg md:text-2xl font-bold text-center mb-2 md:mb-4 text-[#3366FF] hover:underline hover:text-blue-700 transition">
+    SUPERCOMPUTINGAFRICA 1st Edition
+  </h1>
+</a>
+
             <h3 className="text-base md:text-lg font-semibold text-[#6699FF] mb-1 md:mb-2">
               December 2025
             </h3>
             <p className="text-center text-gray-600 text-sm md:text-base mb-4">
-              Exact Location to be announced
-              <br /> 
+              Location : UM6P, Benguerir
+              <br/> 
             </p>
           </div>
           <div className="flex flex-col sm:flex-row items-center justify-center mt-4 sm:mt-6 space-y-4 sm:space-x-8 sm:space-y-0">

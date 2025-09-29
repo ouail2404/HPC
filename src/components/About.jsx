@@ -1,7 +1,7 @@
 import React from "react";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
-import WalidImage from "../img/H-M.jpg"; // Replace with actual image path
+import WalidImage from "../img/wido_1.jpeg"; // Replace with actual image path
 import OuailImage from "../img/O-M.jpg"; // Replace with actual image path
 import SafaeImage from "../img/safae.jpg"; // Replace with actual image path
 

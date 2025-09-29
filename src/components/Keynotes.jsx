@@ -5,6 +5,14 @@ import Kissami from "../img/KISSAMI.png";
 import sharma from "../img/sharma.png";
 import rahim from"../img/rahim.png";
 import robert from "../img/ronert.png";
+import Saoud from "../img/Saoud.jpeg"
+import Lamaazi from "../img/lammazi.jpg"
+import naji from "../img/naji.jpeg"
+import nico from "../img/Nico.jpeg"
+import chami from "../img/Chami.jpeg"
+import  Atif from "../img/atif.jpeg"
+
+
 
 
 const speakers = [
@@ -31,6 +39,30 @@ const speakers = [
   {
     name: "Dr. Robert Basmadjian",
     image: robert,
+  },
+  {
+    name: "Dr. Adnane Saoud",
+    image: Saoud,
+  },
+  {
+    name: "Dr. Hanane Lamaazi",
+    image: Lamaazi ,
+  },
+  {
+    name: "Dr. Najem Naji",
+    image: naji,
+  },
+  {
+    name: "Dr. Nicolas Greneche",
+    image: nico,
+  },
+  {
+    name: "Dr. Soufiane Chami",
+    image: chami,
+  },
+  {
+    name: "Dr. Sara El-Ateif",
+    image: Atif,
   },
 ];
 

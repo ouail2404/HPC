@@ -14,7 +14,7 @@ const Footer = () => {
         {/* Logo and About Section */}
         <div className="space-y-6">
           <h1 className="text-3xl font-bold md:text-4xl">
-            Morocco <span className="text-blue-500">HPC</span>
+            Morocco<span className="text-blue-500">HPC</span>
           </h1>
           <p className="text-lg leading-relaxed">
             Non-profit Organization to Promote HPC Growth in Morocco Across the
@@ -28,17 +28,9 @@ const Footer = () => {
         {/* Contact Section */}
         <div className="space-y-6">
           <h3 className="text-xl font-bold md:text-2xl">Contact Us</h3>
-          <p className="text-lg">team@morocco.hpc</p>
+          <p className="text-lg">moroccohpc@gmail.com</p>
           <ul className="flex space-x-4">
-            <li>
-              <a
-                href="#"
-                className="hover:text-blue-500 transition duration-300"
-                aria-label="Instagram"
-              >
-                <FaInstagram size={28} />
-              </a>
-            </li>
+            
             <li>
               <a
                 href="https://www.linkedin.com/company/moroccohpc/posts/?feedView=all"
@@ -48,15 +40,7 @@ const Footer = () => {
                 <FaLinkedin size={28} />
               </a>
             </li>
-            <li>
-              <a
-                href="#"
-                className="hover:text-blue-500 transition duration-300"
-                aria-label="Facebook"
-              >
-                <FaFacebook size={28} />
-              </a>
-            </li>
+            
             <li>
               <a
                 href="https://www.youtube.com/@MoroccoHPC"
@@ -66,15 +50,7 @@ const Footer = () => {
                 <FaYoutube size={28} />
               </a>
             </li>
-            <li>
-              <a
-                href="#"
-                className="hover:text-blue-500 transition duration-300"
-                aria-label="Twitter"
-              >
-                <FaTwitter size={28} />
-              </a>
-            </li>
+          
           </ul>
         </div>
 
